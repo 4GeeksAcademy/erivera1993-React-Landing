@@ -4,37 +4,81 @@ import React from "react";
 const Home = () => {
 	return (
 		<>
-			<nav class="navbar navbar-expand-lg navbar-light bg-light">
-				<div class="container-fluid">
-					<a class="navbar-brand" href="#">Navbar</a>
-					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-						<span class="navbar-toggler-icon"></span>
+			<nav className="navbar navbar-expand-lg navbar-light bg-dark">
+				<div className="container-fluid">
+					<a className="navbar-brand link-light" href="#">Start Bootstrap</a>
+					<button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+						<span className="navbar-toggler-icon"></span>
 					</button>
-					<div class="collapse navbar-collapse" id="navbarNavDropdown">
-						<ul class="navbar-nav">
-							<li class="nav-item">
-								<a class="nav-link active" aria-current="page" href="#">Home</a>
+					<div className="collapse navbar-collapse" id="navbarNavDropdown">
+						<ul className="navbar-nav ms-auto">
+							<li className="nav-item">
+								<a className="nav-link active link-light" aria-current="page" href="#">Home</a>
 							</li>
-							<li class="nav-item">
-								<a class="nav-link" href="#">Features</a>
+							<li className="nav-item">
+								<a className="nav-link link-light" href="#">About</a>
 							</li>
-							<li class="nav-item">
-								<a class="nav-link" href="#">Pricing</a>
+							<li className="nav-item">
+								<a className="nav-link link-light" href="#">Services</a>
+							</li>
+							<li className="nav-item">
+								<a className="nav-link link-light" href="#">Contact</a>
 							</li>
 						</ul>
 					</div>
 				</div>
 			</nav>
-
-			<div className="card" style={{ width: "18rem" }}>
-				<img src="https://placehold.co/500x325" className="card-img-top" alt="..." />
-				<div className="card-body">
-					<h5 className="card-title">Card title</h5>
-					<p className="card-text">Some quick example text to build on the card title and make up the bulk of the card's
-						content.</p>
-					<a href="#" className="btn btn-primary">Go somewhere</a>
+			<main className="d-flex flex-column">
+				<div className="py-2 px-4 my-2 bg-light container rounded">
+					<h1>A Warm Welcome</h1>
+					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nobis in necessitatibus ex dicta. Nesciunt dolores recusandae nihil omnis porro assumenda amet aspernatur suscipit cumque possimus, esse fuga nobis voluptate sit.</p>
+					<a href="#" className="btn btn-primary">Call to action!</a>
 				</div>
-			</div>
+				<div className="d-flex gap-3 justify-content-center container my-3">
+					<div className="card" style={{ width: "18rem" }}>
+						<img src="https://placehold.co/500x325" className="card-img-top" alt="..." />
+						<div className="card-body">
+							<h5 className="card-title">Card title</h5>
+							<p className="card-text">Some quick example text to build on the card title and make up the bulk of the card's
+								content.</p>
+							<a href="#" className="btn btn-primary">Go somewhere</a>
+						</div>
+					</div>
+
+					<div className="card" style={{ width: "18rem" }}>
+						<img src="https://placehold.co/500x325" className="card-img-top" alt="..." />
+						<div className="card-body">
+							<h5 className="card-title">Card title</h5>
+							<p className="card-text">Some quick example text to build on the card title and make up the bulk of the card's
+								content.</p>
+							<a href="#" className="btn btn-primary">Go somewhere</a>
+						</div>
+					</div>
+
+					<div className="card" style={{ width: "18rem" }}>
+						<img src="https://placehold.co/500x325" className="card-img-top" alt="..." />
+						<div className="card-body">
+							<h5 className="card-title">Card title</h5>
+							<p className="card-text">Some quick example text to build on the card title and make up the bulk of the card's
+								content.</p>
+							<a href="#" className="btn btn-primary">Go somewhere</a>
+						</div>
+					</div>
+
+					<div className="card" style={{ width: "18rem" }}>
+						<img src="https://placehold.co/500x325" className="card-img-top" alt="..." />
+						<div className="card-body">
+							<h5 className="card-title">Card title</h5>
+							<p className="card-text">Some quick example text to build on the card title and make up the bulk of the card's
+								content.</p>
+							<a href="#" className="btn btn-primary">Go somewhere</a>
+						</div>
+					</div>
+				</div>
+			</main>
+			<footer className="py-3 bg-black text-light text-center">
+				<p>Copyright @ your website 2019</p>
+			</footer>
 		</>
 
 	);
